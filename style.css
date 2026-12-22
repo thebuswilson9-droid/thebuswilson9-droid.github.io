@@ -1,0 +1,90 @@
+/* Colors: change these to restyle the whole page */
+:root {
+  --bg: #eef1f5;
+  --panel: #ffffff;
+  --text: #17202e;
+  --line: #b8c2d1;
+  --accent: #1f5fbf;
+  --bar-text: #ffffff;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141a24;
+    --panel: #1e2634;
+    --text: #e8edf5;
+    --line: #3a475c;
+    --accent: #8ab4ff;
+    --bar-text: #0d1420;
+    color-scheme: dark;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+h1 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+  margin: 0 0 .5rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 2.5rem 0 .75rem;
+  padding-bottom: .25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0;
+}
+
+p, ul {
+  margin: .5rem 0;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* The project is framed like a Windows app window */
+.window {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.window h3 {
+  margin: 0;
+  padding: .5rem 1rem;
+  background: var(--accent);
+  color: var(--bar-text);
+}
+
+.window div {
+  padding: 1rem;
+}
+
+.window img {
+  display: block;
+  max-width: 100%;
+}
