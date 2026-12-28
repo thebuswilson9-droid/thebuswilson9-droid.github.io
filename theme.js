@@ -25,9 +25,9 @@ themeButton.addEventListener("click", () => {
 });
 
 
-// const savedTheme = localStorage.getItem("theme");
-// if (savedTheme=="dark") 
-// {
-//   root.dataset.theme = savedTheme;
-//   themeButton.textContent = savedTheme === "dark" ? "Light mode" : "Dark mode";
-// }
+const savedTheme = localStorage.getItem("theme");
+if (savedTheme=="dark") 
+{
+  root.dataset.theme = savedTheme;
+  themeButton.textContent = savedTheme === "dark" ? "Light mode" : "Dark mode";
+}
