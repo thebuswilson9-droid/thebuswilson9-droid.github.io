@@ -105,4 +105,46 @@ a
   max-width: 100%;
 }
 
+/* NAVIGATION BAR */
+nav {
+  position: sticky;
+  top: .75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .25rem;
+  width: fit-content;
+  max-width: 90%;
+  margin: .75rem auto;
+  padding: .4rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+}
 
+html { scroll-behavior: smooth; }
+h2 { scroll-margin-top: 4rem; }
+
+nav a
+{
+  padding: .35rem .9rem;
+  border-radius: 999px;
+  color: var(--text);
+  text-decoration: wavy;
+  transition: background-color .3s, color .3s;
+}
+
+nav a:hover
+{
+  background: var(--accent);
+  color: var(--bar-text);
+}
+
+nav button
+{
+  padding: .35rem .9rem;
+  border-radius: 999px;
+  color: var(--text);
+  text-decoration: wavy;
+  transition: background-color .3s, color .3s;
+}
